@@ -1,0 +1,74 @@
+[
+  {
+    "id": "q_konveksi", "topic": "Suhu & Kalor", "difficulty": "Mudah",
+    "question": "Angin dingin di puncak membawa panas menjauh dari tubuhmu. Perpindahan kalor bersama aliran udara ini disebut…",
+    "options": ["Konduksi", "Konveksi", "Radiasi", "Sublimasi"], "correctIndex": 1, "rewardItemId": "item_jaket_termal", "penalty": { "stamina": -10 },
+    "explanation": "Konveksi memindahkan kalor bersama aliran fluida, termasuk udara. Lapisan penahan angin mengurangi hilangnya panas; lapisan aluminium juga memantulkan radiasi termal."
+  },
+  {
+    "id": "q_konduksi", "topic": "Suhu & Kalor", "difficulty": "Mudah",
+    "question": "Tanganmu terasa dingin saat menyentuh tongkat logam. Mengapa sarung tangan membantu mengurangi rasa dingin itu?",
+    "options": ["Kain menghasilkan panas tanpa energi", "Logam mengalirkan dingin ke tubuh", "Kain menghambat konduksi panas dari tangan", "Kain menghentikan seluruh perpindahan kalor"], "correctIndex": 2, "rewardItemId": "item_jaket_termal", "penalty": { "stamina": -10 },
+    "explanation": "Kalor mengalir dari tangan yang lebih hangat ke logam yang lebih dingin melalui konduksi. Bahan isolator memperlambat perpindahan itu. Menjaga tubuh kering dan hangat membantu mencegah hipotermia."
+  },
+  {
+    "id": "q_kondensasi", "topic": "Perubahan Wujud Zat", "difficulty": "Mudah",
+    "question": "Udara lembap naik ke lereng, lalu mendingin. Uap air berubah menjadi butiran air pembentuk awan melalui proses…",
+    "options": ["Mengembun (kondensasi)", "Mencair", "Menyublim", "Menguap"], "correctIndex": 0, "rewardItemId": "item_jas_hujan", "penalty": { "stamina": -10 },
+    "explanation": "Kondensasi adalah perubahan gas menjadi cair ketika uap air mendingin hingga jenuh. Butiran air di awan dapat bergabung dan jatuh sebagai hujan ketika cukup besar. Siapkan poncomu!"
+  },
+  {
+    "id": "q_deposisi", "topic": "Perubahan Wujud Zat", "difficulty": "Menantang",
+    "question": "Di pegunungan yang sangat dingin, uap air langsung menjadi kristal es tanpa melewati fase cair. Peristiwa ini disebut…",
+    "options": ["Menguap", "Membeku", "Menyublim", "Mengkristal (deposisi)"], "correctIndex": 3, "rewardItemId": "item_jas_hujan", "penalty": { "stamina": -10 },
+    "explanation": "Deposisi mengubah gas langsung menjadi padat. Kebalikannya adalah menyublim, yaitu padat langsung menjadi gas. Mengembun berbeda: hasilnya cair, seperti embun pada daun."
+  },
+  {
+    "id": "q_tekanan", "topic": "Tekanan Udara", "difficulty": "Sedang",
+    "question": "Di puncak, air mendidih pada suhu lebih rendah daripada di pantai. Apa penyebab utamanya?",
+    "options": ["Air kehilangan seluruh massanya", "Tekanan udara di puncak lebih rendah", "Gaya gravitasi di puncak hilang", "Udara di puncak menekan lebih kuat"], "correctIndex": 1, "rewardItemId": "item_ransum", "penalty": { "stamina": -10 },
+    "explanation": "Lapisan udara di atas puncak lebih sedikit, sehingga tekanan atmosfer lebih rendah. Titik didih air pun turun. Tekanan parsial oksigen juga turun, sehingga tubuh lebih sulit memperoleh oksigen saat mendaki."
+  },
+  {
+    "id": "q_hidrostatis", "topic": "Tekanan Hidrostatis", "difficulty": "Sedang",
+    "question": "Botol air berlubang di bagian atas dan bawah. Mengapa air dari lubang bawah menyembur lebih kuat?",
+    "options": ["Air di bawah selalu lebih panas", "Lubang atas tidak dipengaruhi gravitasi", "Tekanan air bertambah dengan kedalaman", "Massa jenis air bawah pasti lebih besar"], "correctIndex": 2, "rewardItemId": "item_ransum", "penalty": { "stamina": -10 },
+    "explanation": "Tekanan hidrostatis mengikuti p = ρgh. Pada cairan yang sama, makin dalam posisi lubang dari permukaan air, makin besar tekanannya. Tekanan yang lebih besar mendorong air keluar lebih kuat."
+  },
+  {
+    "id": "q_pernapasan", "topic": "Sistem Pernapasan", "difficulty": "Sedang",
+    "question": "Gas SO₂ dari kawah mengiritasi saluran napas. Tindakan paling tepat untuk menjaga proses pertukaran gas di paru-paru adalah…",
+    "options": ["Segera menjauhi kawah menuju udara bersih", "Mengandalkan masker kain untuk menyaring SO₂", "Berlari masuk ke kepulan gas", "Tetap di kawah sambil menahan napas"], "correctIndex": 0, "rewardItemId": "item_masker_kain", "penalty": { "stamina": -10 },
+    "explanation": "Oksigen dan karbon dioksida bertukar di alveolus. SO₂ mengiritasi saluran napas dan mengganggu pernapasan. Masker kain maupun N95 tidak menyaring gas SO₂: jauhi sumber gas dan ikuti petugas."
+  },
+  {
+    "id": "q_energi", "topic": "Pencernaan & Energi", "difficulty": "Mudah",
+    "question": "Kamu makan nasi sebelum mendaki. Karbohidrat di dalamnya dicerna menjadi zat sederhana yang dipakai sel untuk energi, yaitu…",
+    "options": ["Oksigen", "Protein", "Kalsium", "Glukosa"], "correctIndex": 3, "rewardItemId": "item_ransum", "penalty": { "stamina": -10 },
+    "explanation": "Karbohidrat seperti pati dicerna menjadi gula sederhana, termasuk glukosa. Glukosa diserap di usus halus dan digunakan dalam respirasi sel untuk menghasilkan energi bagi kerja otot."
+  },
+  {
+    "id": "q_gesekan", "topic": "Gaya & Gerak", "difficulty": "Mudah",
+    "question": "Jalur berbatu menjadi licin setelah hujan. Sol sepatu beralur membantu pendaki karena…",
+    "options": ["Menghilangkan berat tubuh", "Meningkatkan cengkeraman pada permukaan", "Menghilangkan gaya gravitasi", "Selalu mengurangi gaya gesek"], "correctIndex": 1, "rewardItemId": "item_p3k", "penalty": { "stamina": -10 },
+    "explanation": "Alur sol membantu mencengkeram permukaan dan menyalurkan air, sehingga mengurangi risiko tergelincir. Lumut dan air tetap dapat mengurangi gesekan; melangkahlah perlahan dan pilih pijakan yang stabil."
+  },
+  {
+    "id": "q_perintis", "topic": "Ekosistem Hutan", "difficulty": "Sedang",
+    "question": "Lumut mulai tumbuh di permukaan yang miskin tanah. Bagaimana lumut membantu tumbuhan lain tumbuh kemudian?",
+    "options": ["Menghabiskan semua air di sekitarnya", "Mengubah batu menjadi makanan secara langsung", "Menahan air dan menambah bahan organik", "Mencegah tumbuhan lain memperoleh cahaya"], "correctIndex": 2, "rewardItemId": "item_p3k", "penalty": { "stamina": -10 },
+    "explanation": "Lumut dapat berperan sebagai vegetasi perintis. Lumut menahan kelembapan dan menyumbang bahan organik saat mati, membantu pembentukan tanah. Tumbuhan paku dan vegetasi lain dapat tumbuh ketika kondisi mendukung."
+  },
+  {
+    "id": "q_tumbuhan", "topic": "Ekosistem & Tumbuhan", "difficulty": "Sedang",
+    "question": "Kamu menemukan buah liar yang dimakan burung. Apa kesimpulan ilmiah paling tepat tentang keamanannya bagi manusia?",
+    "options": ["Pasti aman karena dimakan burung", "Pasti aman jika warnanya cerah", "Cukup dicicipi sedikit untuk menguji racun", "Belum tentu aman; perlu identifikasi ahli"], "correctIndex": 3, "rewardItemId": "item_p3k", "penalty": { "stamina": -10 },
+    "explanation": "Respons terhadap zat beracun berbeda antarspesies. Warna, aroma, atau dimakan hewan bukan bukti aman bagi manusia. Jangan mencicipi tumbuhan liar yang belum diidentifikasi dengan pasti oleh ahli."
+  },
+  {
+    "id": "q_reflektor", "topic": "Cahaya & Alat Optik", "difficulty": "Sedang",
+    "question": "Reflektor cekung di belakang LED membantu senter menerangi jalur. Apa fungsi reflektor tersebut?",
+    "options": ["Memantulkan cahaya agar lebih terarah", "Mengubah kabut menjadi udara kering", "Menghasilkan listrik dari cahaya", "Menyerap seluruh cahaya LED"], "correctIndex": 0, "rewardItemId": "item_senter", "penalty": { "stamina": -10 },
+    "explanation": "Reflektor memantulkan cahaya sumber ke arah depan. Kabut tetap menghamburkan cahaya, sehingga senter tidak menghilangkan kabut. Gunakan cahaya secukupnya ke jalur dekat dan bergerak perlahan."
+  }
+]

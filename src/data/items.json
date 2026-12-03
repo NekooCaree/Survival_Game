@@ -1,0 +1,8 @@
+[
+  { "id": "item_jas_hujan", "name": "Jas Hujan Ponco", "shortName": "Ponco", "type": "equipment", "description": "Menjaga pakaian tetap kering saat hujan dan mengurangi kehilangan panas akibat angin.", "icon": "umbrella", "effects": {} },
+  { "id": "item_p3k", "name": "Kotak P3K", "shortName": "P3K", "type": "consumable", "description": "Perawatan luka ringan. Pulihkan +35 HP atau gunakan saat terpeleset.", "icon": "medical", "image": "/assets/icons/p3k.jpg", "effects": { "hp": 35 } },
+  { "id": "item_ransum", "name": "Ransum & Air Mineral", "shortName": "Ransum", "type": "consumable", "description": "Bekal energi perjalanan: +40 stamina, +10 HP, dan +5 kehangatan dalam permainan.", "icon": "food", "image": "/assets/icons/bekal.jpg", "effects": { "stamina": 40, "hp": 10, "temperature": 5 } },
+  { "id": "item_senter", "name": "Senter LED", "shortName": "Senter", "type": "equipment", "description": "Membantu melihat jalur gelap. Arahkan ke dekat tanah dan tetap berhati-hati di kabut.", "icon": "flashlight", "image": "/assets/icons/senter.jpg", "effects": {} },
+  { "id": "item_jaket_termal", "name": "Jaket Termal Aluminium", "shortName": "Jaket termal", "type": "equipment", "description": "Mengurangi kehilangan panas tubuh karena radiasi dan angin saat mendekati puncak.", "icon": "shirt", "image": "/assets/icons/jaket.jpg", "effects": {} },
+  { "id": "item_masker_kain", "name": "Masker Kain & Filter", "shortName": "Masker", "type": "equipment", "description": "Membantu mengurangi sebagian debu, BUKAN menyaring gas SO₂. Saat ada gas, segera jauhi kawah menuju udara bersih.", "icon": "mask", "effects": {} }
+]

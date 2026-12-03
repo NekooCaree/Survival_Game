@@ -1,0 +1,31 @@
+{
+  "backgrounds": [
+    "/assets/backgrounds/bg_basecamp.webp",
+    "/assets/backgrounds/bg_gameover.webp",
+    "/assets/backgrounds/bg_hutan.webp",
+    "/assets/backgrounds/bg_puncak.webp",
+    "/assets/backgrounds/bg_sabana.webp",
+    "/assets/backgrounds/bg_sungai.webp",
+    "/assets/backgrounds/bg_tittle.webp"
+  ],
+  "characters": [
+    "/assets/characters/char_cold_full.png",
+    "/assets/characters/char_happy_full.png",
+    "/assets/characters/char_hurt_full.png",
+    "/assets/characters/char_normal_full.png",
+    "/assets/characters/orang bahagia.jpg",
+    "/assets/characters/orang berangkat.jpg",
+    "/assets/characters/orang kedinginan.jpg",
+    "/assets/characters/orang kelelahan.jpg",
+    "/assets/characters/orang membawa peta.jpg"
+  ],
+  "icons": [
+    "/assets/icons/bekal.jpg",
+    "/assets/icons/jaket.jpg",
+    "/assets/icons/kompas.jpg",
+    "/assets/icons/p3k.jpg",
+    "/assets/icons/senter.jpg",
+    "/assets/icons/tenda.jpg"
+  ],
+  "audio": []
+}
